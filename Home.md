@@ -49,7 +49,6 @@ PostgreSQL asennuksen jälkeen muutettiin kahta configuraatio tiedostoa, pg_hba 
 
 pg_hba lisättiin sääntö joka sallii yhteyden oton lähiverkosta.
 
-`# TYPE  DATABASE        USER            ADDRESS                 METHOD`
 `# Allow connections from local area network`
 `host	all		all		192.168.192.0/24	scram-sha-256`
 
