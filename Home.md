@@ -108,3 +108,75 @@ C:\Program Files\PostgreSQL\15\data
 
 # Allow connections from local area network
 host	all		all		192.168.192.0/24	scram-sha-256
+
+C:\Windows\system32>netstat -ab
+
+Active Connections
+
+  Proto  Local Address          Foreign Address        State
+  TCP    0.0.0.0:135            adminws:0              LISTENING
+  RpcSs
+ [svchost.exe]
+  TCP    0.0.0.0:445            adminws:0              LISTENING
+ Can not obtain ownership information
+  TCP    0.0.0.0:5040           adminws:0              LISTENING
+  CDPSvc
+ [svchost.exe]
+  TCP    0.0.0.0:5432           adminws:0              LISTENING
+ [postgres.exe]
+  TCP    0.0.0.0:7680           adminws:0              LISTENING
+ Can not obtain ownership information
+  TCP    0.0.0.0:49664          adminws:0              LISTENING
+ [lsass.exe]
+  TCP    0.0.0.0:49665          adminws:0              LISTENING
+ Can not obtain ownership information
+  TCP    0.0.0.0:49666          adminws:0              LISTENING
+  EventLog
+ [svchost.exe]
+  TCP    0.0.0.0:49667          adminws:0              LISTENING
+  Schedule
+ [svchost.exe]
+  TCP    0.0.0.0:49668          adminws:0              LISTENING
+ [spoolsv.exe]
+  TCP    0.0.0.0:49669          adminws:0              LISTENING
+ [lsass.exe]
+  TCP    0.0.0.0:49673          adminws:0              LISTENING
+ Can not obtain ownership information
+  TCP    127.0.0.1:6432         adminws:0              LISTENING
+ [pgbouncer.exe]
+  TCP    127.0.0.1:49670        adminws:49671          ESTABLISHED
+ [pgbouncer.exe]
+  TCP    127.0.0.1:49671        adminws:49670          ESTABLISHED
+ [pgbouncer.exe]
+  TCP    169.254.119.22:139     adminws:0              LISTENING
+ Can not obtain ownership information
+  TCP    [::]:135               adminws:0              LISTENING
+  RpcSs
+ [svchost.exe]
+  TCP    [::]:445               adminws:0              LISTENING
+ Can not obtain ownership information
+  TCP    [::]:5432              adminws:0              LISTENING
+ [postgres.exe]
+  TCP    [::]:7680              adminws:0              LISTENING
+ Can not obtain ownership information
+  TCP    [::]:49664             adminws:0              LISTENING
+ [lsass.exe]
+  TCP    [::]:49665             adminws:0              LISTENING
+ Can not obtain ownership information
+  TCP    [::]:49666             adminws:0              LISTENING
+  EventLog
+ [svchost.exe]
+  TCP    [::]:49667             adminws:0              LISTENING
+  Schedule
+ [svchost.exe]
+  TCP    [::]:49668             adminws:0              LISTENING
+ [spoolsv.exe]
+  TCP    [::]:49669             adminws:0              LISTENING
+ [lsass.exe]
+  TCP    [::]:49673             adminws:0              LISTENING
+ Can not obtain ownership information
+  TCP    [::1]:5432             adminws:49674          ESTABLISHED
+ [postgres.exe]
+  TCP    [::1]:6432             adminws:0              LISTENING
+ [pgbouncer.exe]
+  TCP    [::1]:49674            adminws:5432           ESTABLISHED
