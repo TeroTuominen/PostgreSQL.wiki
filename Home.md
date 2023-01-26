@@ -135,4 +135,4 @@ Active Connections
  [postgres.exe]
   TCP    [::1]:6432             adminws:0              LISTENING
  [pgbouncer.exe]
-  TCP    [::1]:49674            adminws:5432           ESTABLISHED
+  TCP    [::1]:49674            adminws:5432           ESTABLISHED`
