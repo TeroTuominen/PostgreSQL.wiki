@@ -49,30 +49,30 @@ PostgreSQL asennuksen jälkeen muutettiin kahta configuraatio tiedostoa, pg_hba 
 
 pg_hba lisättiin sääntö joka sallii yhteyden oton lähiverkosta.
 
-# TYPE  DATABASE        USER            ADDRESS                 METHOD
-# Allow connections from local area network
-host	all		all		192.168.192.0/24	scram-sha-256
+`# TYPE  DATABASE        USER            ADDRESS                 METHOD`
+`# Allow connections from local area network`
+`host	all		all		192.168.192.0/24	scram-sha-256`
 
 postgresql.conf varattiin 3 pääkäyttäjä yhteyttä.
 
-# - Connection Settings -
+`# - Connection Settings -`
 
-listen_addresses = '*'		# what IP address(es) to listen on;
-					# comma-separated list of addresses;
-					# defaults to 'localhost'; use '*' for all
-					# (change requires restart)
-port = 5432				# (change requires restart)
-max_connections = 100			# (change requires restart)
-superuser_reserved_connections = 3	# (change requires restart)
-#unix_socket_directories = ''	# comma-separated list of directories
-					# (change requires restart)
-#unix_socket_group = ''			# (change requires restart)
-#unix_socket_permissions = 0777		# begin with 0 to use octal notation
-					# (change requires restart)
-#bonjour = off				# advertise server via Bonjour
-					# (change requires restart)
-#bonjour_name = ''			# defaults to the computer name
-					# (change requires restart)
+`listen_addresses = '*'		# what IP address(es) to listen on;`
+					`# comma-separated list of addresses;`
+					`# defaults to 'localhost'; use '*' for all`
+					`# (change requires restart)`
+`port = 5432				# (change requires restart)`
+`max_connections = 100			# (change requires restart)`
+`superuser_reserved_connections = 3	# (change requires restart)`
+`#unix_socket_directories = ''	# comma-separated list of directories`
+					`# (change requires restart)`
+`#unix_socket_group = ''			# (change requires restart)`
+`#unix_socket_permissions = 0777		# begin with 0 to use octal notation`
+					`# (change requires restart)`
+`#bonjour = off				# advertise server via Bonjour`
+					`# (change requires restart)`
+`#bonjour_name = ''			# defaults to the computer name`
+					`# (change requires restart)`
 
 
 
