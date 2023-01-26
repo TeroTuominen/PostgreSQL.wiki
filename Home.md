@@ -35,49 +35,25 @@ salasana | Q2werty
 Portti | 6432
 
 PostGIS (paikkatieto lisäosa)
-Asennetaan Spatial Database
+Asennettiin Spatial Database
 Database Name | postgis_33_sample
 
-Hyväksytään PROJ_LB (projektiokirjasto maapallosta) Ympäristötieto windowsiin
-Hyväksytään GDAL_DATA
-Otetaan RASTERI käyttöön
+# Tietokantapalvelimenhallintatyökalu
 
 pgAdmin | Q2werty
 
-"postgres" tietokantaan ei itse tehdä mitään
 
-... on dialogin symboli
+PostgreSQL asennuksen jälkeen muutettiin kahta configuraatio tiedostoa, pg_hba ja postgresql.conf.
 
-PostgreSQL tulee aina kirjoittaa pienellä
 
-Collation = aakkostus, valitaan Finnish
 
-Schema = nimiavaruus
-
-Kannattaa välttää ä ja ö, tableissa
-yksikössä
-
-Listen = ollaan valmis ottamaan yhteys
-
-pg_hba
+pg_hba lisättiin sääntö joka sallii yhteyden oton lähiverkosta.
 
 # TYPE  DATABASE        USER            ADDRESS                 METHOD
-
-# "local" is for Unix domain socket connections only
-local   all             all                                     scram-sha-256
-# IPv4 local connections:
-host    all             all             127.0.0.1/32            scram-sha-256
-# IPv6 local connections:
-host    all             all             ::1/128                 scram-sha-256
 # Allow connections from local area network
 host	all		all		192.168.192.0/24	scram-sha-256
-# Allow replication connections from localhost, by a user with the
-# replication privilege.
-local   replication     all                                     scram-sha-256
-host    replication     all             127.0.0.1/32            scram-sha-256
-host    replication     all             ::1/128                 scram-sha-256
 
-postgresql.conf
+postgresql.conf varattiin 3 pääkäyttäjä yhteyttä.
 
 # - Connection Settings -
 
@@ -105,9 +81,6 @@ C:\Program Files\PostgreSQL\15\bin
 
 
 C:\Program Files\PostgreSQL\15\data
-
-# Allow connections from local area network
-host	all		all		192.168.192.0/24	scram-sha-256
 
 C:\Windows\system32>netstat -ab
 
