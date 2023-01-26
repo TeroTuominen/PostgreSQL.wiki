@@ -39,5 +39,7 @@ Yhteyksien sallimiseksi `pg_hba.conf` tiedostoon lisättiin sääntö:
 
 
 `# TYPE  DATABASE        USER            ADDRESS                 METHOD`
+
 `# Allow connections from local area network`
+
 `host	all		all		192.168.192.0/24	scram-sha-256`
