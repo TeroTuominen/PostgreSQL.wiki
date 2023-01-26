@@ -1,16 +1,14 @@
 ## PostgreSQL-dokumentaatio
 
+Asennussijainti
 Asennuskansio C:\Program Files\PostgreSQL\15
 Tietokannat asennetaan C:\Program Files\PostgreSQL\15\data
 
 Pääkäyttäjätunnus | postgres
 Salasana | Q2werty
 
-Datapalvelinportti | 5432
+TCP-portti | 5432
 
-Locale: 
-
-Problem step recorder
 
 Installation Directory: C:\Program Files\PostgreSQL\15
 Server Installation Directory: C:\Program Files\PostgreSQL\15
