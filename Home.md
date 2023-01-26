@@ -47,13 +47,13 @@ PostgreSQL asennuksen jälkeen muutettiin kahta configuraatio tiedostoa, pg_hba 
 
 
 
-pg_hba lisättiin sääntö joka sallii yhteyden oton lähiverkosta.
+*pg_hba lisättiin sääntö joka sallii yhteyden oton lähiverkosta.
 
 `# Allow connections from local area network`
 
 `host	all		all		192.168.192.0/24	scram-sha-256`
 
-postgresql.conf varattiin 3 pääkäyttäjä yhteyttä.
+*postgresql.conf varattiin 3 pääkäyttäjä yhteyttä.
 
 
 `superuser_reserved_connections = 3	# (change requires restart)`
